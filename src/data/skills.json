@@ -1,0 +1,145 @@
+
+[
+  {
+    "name": "Python",
+    "proficiency": 90,
+    "isProgrammingLanguage": true,
+    "learnedInEducation": true,
+    "usedInWork": true,
+    "usageExample": "A core language used to build the GenAI-powered contract summarization pipeline and for core NLP tasks in the 'Vyaakhya' university project.",
+    "degreeLevel": "Bachelor of Technology",
+    "degreeName": "Computer Engineering"
+  },
+  {
+    "name": "SQL",
+    "proficiency": 95,
+    "isProgrammingLanguage": true,
+    "learnedInEducation": true,
+    "usedInWork": true,
+    "usageExample": "Essential for designing and deploying semantic data layers at ZS Associates, enabling unified access to complex pharmaceutical datasets.",
+    "degreeLevel": "Bachelor of Technology",
+    "degreeName": "Computer Engineering"
+  },
+  {
+    "name": "PySpark",
+    "proficiency": 90,
+    "isProgrammingLanguage": true,
+    "learnedInEducation": false,
+    "usedInWork": true,
+    "usageExample": "Key technology for modernizing the 'Smart Product Surveillance' codebase, which improved data processing performance by 60%."
+  },
+  {
+    "name": "Java",
+    "proficiency": 85,
+    "isProgrammingLanguage": true,
+    "learnedInEducation": true,
+    "usedInWork": false,
+    "usageExample": "A core language learned during the Bachelor of Technology in Computer Engineering program, providing a strong foundation in object-oriented programming.",
+    "degreeLevel": "Bachelor of Technology",
+    "degreeName": "Computer Engineering"
+  },
+  {
+    "name": "C++",
+    "proficiency": 85,
+    "isProgrammingLanguage": true,
+    "learnedInEducation": true,
+    "usedInWork": false,
+    "usageExample": "A foundational language learned during the Bachelor of Technology in Computer Engineering program, used for understanding high-performance computing concepts.",
+    "degreeLevel": "Bachelor of Technology",
+    "degreeName": "Computer Engineering"
+  },
+  {
+    "name": "SPARQL",
+    "proficiency": 80,
+    "isProgrammingLanguage": true,
+    "learnedInEducation": false,
+    "usedInWork": true,
+    "usageExample": "Utilized in the 'Semantic Layer Creation' project to query graph databases within the MarkLogic environment."
+  },
+  {
+    "name": "Jinja2",
+    "proficiency": 95,
+    "isProgrammingLanguage": true,
+    "learnedInEducation": false,
+    "usedInWork": true,
+    "usageExample": "Used for creating dynamic and reusable templates in the 'GenAI-Based Contract Summarization' project, which helped in generating formatted summary documents."
+  },
+  {
+    "name": "AWS",
+    "proficiency": 85,
+    "isProgrammingLanguage": false,
+    "learnedInEducation": false,
+    "usedInWork": true,
+    "usageExample": "The cloud platform of choice for the 'Semantic Layer Creation' project, hosting Databricks environments and enterprise data lakes."
+  },
+  {
+    "name": "Microsoft Azure",
+    "proficiency": 80,
+    "isProgrammingLanguage": false,
+    "learnedInEducation": false,
+    "usedInWork": true,
+    "usageExample": "Leveraged for cloud services in the 'GenAI-Based Contract Summarization' project, including Blob Storage for document management."
+  },
+  {
+    "name": "Databricks",
+    "proficiency": 95,
+    "isProgrammingLanguage": false,
+    "learnedInEducation": true,
+    "usedInWork": true,
+    "usageExample": "The primary tool for all major data engineering and analytics projects at ZS, including semantic layer creation and product surveillance modernization.",
+    "degreeLevel": "Master of Science",
+    "degreeName": "Applied Artificial Intelligence"
+  },
+  {
+    "name": "LLMs",
+    "proficiency": 90,
+    "isProgrammingLanguage": false,
+    "learnedInEducation": true,
+    "usedInWork": true,
+    "usageExample": "A core competency applied in the 'GenAI contract summarization' project and a central focus of the Master of Science in Applied AI program.",
+    "degreeLevel": "Master of Science",
+    "degreeName": "Applied Artificial Intelligence",
+    "certificationName": "McKinsey.org Forward Program"
+  },
+  {
+    "name": "Generative AI",
+    "proficiency": 95,
+    "isProgrammingLanguage": false,
+    "learnedInEducation": true,
+    "usedInWork": true,
+    "usageExample": "A core competency applied in the 'GenAI contract summarization' project and a central focus of the Master of Science in Applied AI program.",
+    "degreeLevel": "Master of Science",
+    "degreeName": "Applied Artificial Intelligence",
+    "certificationName": "McKinsey.org Forward Program"
+  },
+  {
+    "name": "Prompt Engineering",
+    "proficiency": 95,
+    "isProgrammingLanguage": false,
+    "learnedInEducation": true,
+    "usedInWork": true,
+    "usageExample": "Directly applied in the 'GenAI contract summarization' project to design and refine prompts that guided the language model to produce accurate and concise summaries.",
+    "degreeLevel": "Master of Science",
+    "degreeName": "Applied Artificial Intelligence"
+  },
+  {
+    "name": "Agile Methodologies",
+    "proficiency": 90,
+    "isProgrammingLanguage": false,
+    "learnedInEducation": false,
+    "usedInWork": true,
+    "usageExample": "Applied SAFe principles at the team level, collaborating in Agile Release Trains (ARTs) to drive continuous delivery.",
+    "certificationName": "SAFe 5 Certified Practitioner"
+  },
+   {
+    "name": "Leadership",
+    "proficiency": 0,
+    "isProgrammingLanguage": false,
+    "learnedInEducation": true,
+    "usedInWork": true,
+    "usageExample": "As a consultant, I led a cross-functional team of three to deliver a scalable semantic data architecture. This involved not only technical guidance but also managing stakeholder expectations, delegating tasks, and fostering a collaborative environment to ensure the project powered analytics for over one hundred downstream users successfully.",
+    "degreeLevel": "Bachelor of Technology",
+    "degreeName": "Computer Engineering",
+    "certificationName": "McKinsey.org Forward Program"
+  }
+]
